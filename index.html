@@ -124,12 +124,27 @@ dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:5
 dialog .f{display:flex;gap:8px;margin-top:4px}dialog .hintd{font-size:13px;color:var(--mid);margin:-4px 0 12px}
 .call{position:fixed;left:0;right:0;margin:auto;top:10px;z-index:15;background:#2f1b14;color:#fff;border-radius:16px;padding:14px 16px;display:flex;gap:13px;align-items:center;width:min(360px,calc(100vw - 28px));box-shadow:0 18px 50px #2a1b1666;animation:pop .22s ease-out}
 .call .tx b,.call .tx span{display:block}.call .tx{flex:1;min-width:0}.call .tx span{font-size:13.5px;color:#ecd9cf;font-variant-numeric:tabular-nums}.call .end{background:#c5362b;color:#fff;border-radius:10px;height:42px;padding:0 15px;font-weight:600}.call .end:hover{background:#a92b21}
+/* WhatsApp templates */
+#td{width:min(940px,calc(100vw - 28px));height:min(720px,calc(100dvh - 28px));padding:0;overflow:hidden}#td[open]{display:flex;flex-direction:column}
+.th{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}.th h2{margin:0;flex:1;min-width:0}
+.tb{flex:1;min-height:0;overflow:auto;padding:16px 18px}.tf{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--line);align-items:center}
+.tn{font-size:14px;color:var(--mid);margin-bottom:12px}.tb .chips{display:inline-grid;grid-template-columns:repeat(3,auto);margin-bottom:12px}.tb .chips button{padding:0 14px}
+.tl2{border:1px solid var(--line);border-radius:12px;overflow:hidden}.ti{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;width:100%;text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);align-items:start}.ti:last-child{border:0}.ti:hover{background:#fcf8f5}
+.ti b{font-weight:600;overflow-wrap:anywhere}.ti p{color:var(--mid);font-size:14px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.ti small{color:var(--soft);font-size:12.5px;display:block;margin-top:3px}.ti .tg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.ti .why{color:#93261d}
+.te{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}.pv{position:sticky;top:0}.pv h3{font-size:14px;margin-bottom:8px}.ph{background:#efe7dc;border-radius:14px;padding:16px;min-height:170px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.bt3{display:grid;grid-template-columns:128px 1fr 1fr;gap:8px;margin-bottom:8px}.te fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}.te legend{font-size:13.5px;font-weight:600;padding:0;margin-bottom:5px}.te fieldset input,.te fieldset select{margin:0}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cats label{border:1px solid #cdbfb4;border-radius:10px;padding:10px 12px;margin:0;cursor:pointer}.cats label:has(:checked){border-color:var(--brand);background:var(--tint)}.cats input{position:absolute;opacity:0;width:1px;height:1px}.cats label:has(:focus-visible){outline:2px solid var(--brand);outline-offset:2px}.cats small{display:block;font-weight:400;color:var(--mid);font-size:13px}.cats label:has(:disabled){opacity:.6;cursor:default}
+.warn{background:var(--note);color:var(--note-i);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}.err{background:#fbe3e0;color:#93261d;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.wt{background:#fff;border-radius:12px;border-top-left-radius:4px;padding:10px 12px;font-size:14.5px;white-space:pre-wrap;overflow-wrap:anywhere}.wh{font-weight:700;display:block;margin-bottom:4px}.wf{display:block;font-size:12.5px;color:var(--mid);margin-top:6px}
+.wb{display:grid;gap:4px;margin-top:4px;width:100%}.wb>*{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600;color:#1b4f86;text-align:center}.wb button:hover{background:#eef5fc}
+.t-n{background:#ece4db;color:#5b4940}
 /* toast */
 .toast{position:fixed;top:64px;right:18px;z-index:20;background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:12px;box-shadow:0 12px 34px #5f2e1f33;padding:12px 16px;width:min(330px,calc(100vw - 36px));text-align:left;animation:pop .22s ease-out}
 .toast b{display:block;font-size:14.5px}.toast span{display:block;color:var(--mid);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .back,.close{display:none}
 @media(max-width:1100px){.app{grid-template-columns:320px minmax(0,1fr)}.det{position:fixed;inset:0 0 0 auto;width:min(360px,100vw);border-radius:0;z-index:10;box-shadow:-12px 0 40px #5f2e1f33;visibility:hidden;transform:translateX(100%);transition:transform .2s,visibility .2s}.showdet .det{visibility:visible;transform:none}.close{display:inline-flex}}
 @media(min-width:1101px){.info{display:none}}
+@media(max-width:760px){#td{width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0}.te{grid-template-columns:minmax(0,1fr)}.pv{position:static}.tb .chips{display:grid}.bt3{grid-template-columns:1fr 1fr}.bt3 [name^=bv]{grid-column:1/-1}.ti{grid-template-columns:minmax(0,1fr)}.ti .tg{justify-content:flex-start}#tpl{width:44px;padding:0}#tm{width:40px;padding:0}}
 @media(max-width:760px){.top{padding:8px 12px}.demo,.top .lbl{display:none}.app{grid-template-columns:minmax(0,1fr);padding:0;gap:0}.pane{border-radius:0;border-width:0}.conv{display:none}.open .conv{display:flex}.open .lp{display:none}.back{display:inline-flex}.m{max-width:86%}.msgs{padding:12px}.comp{padding-bottom:max(12px,env(safe-area-inset-bottom))}.hint{display:none}.closed{flex-direction:column;align-items:stretch}.box .lbl,.ch .lbl{display:none}.ch .btn{width:40px;padding:0}.ch .tag{display:none}#can{width:44px;padding:0}.box .btn{padding:0 13px}textarea,input,select{font-size:16px!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -137,6 +152,7 @@ dialog .f{display:flex;gap:8px;margin-top:4px}dialog .hintd{font-size:13px;color
 <body>
 <header class="top">
   <h1>Chats</h1><span class="demo">Demo with made-up patients</span><span class="grow"></span>
+  <button class="btn" id="tm" aria-label="WhatsApp templates"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg><span class="lbl">Templates</span></button>
   <button class="btn" id="test"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8M10 20a2 2 0 0 0 4 0"/></svg><span>Test incoming<span class="lbl"> message</span></span></button>
   <button class="btn" id="snd" aria-pressed="true"></button>
 </header>
@@ -161,7 +177,7 @@ dialog .f{display:flex;gap:8px;margin-top:4px}dialog .hintd{font-size:13px;color
       </div>
       <div class="closed" id="closed"><span>More than 24 hours since the patient wrote. WhatsApp allows only a template now.</span><button class="btn main" id="tpl2">Send a template</button></div>
       <form class="box" id="box">
-        <button type="button" class="btn ico" id="tpl" title="Templates" aria-label="Templates"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></button>
+        <button type="button" class="btn" id="tpl" title="Send a template" aria-label="Send a template"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg><span class="lbl">Template</span></button>
         <button type="button" class="btn" id="can" title="Canned responses" aria-label="Canned responses"><svg viewBox="0 0 24 24"><path d="M13 3 5 13h6l-1 8 8-11h-6z"/></svg><span class="lbl">Canned</span></button>
         <textarea id="ta" rows="1"></textarea>
         <button class="btn main" id="send"><svg viewBox="0 0 24 24"><path d="m4 12 16-8-6 16-3-6z"/></svg><span class="lbl" id="sl"></span></button>
@@ -171,11 +187,11 @@ dialog .f{display:flex;gap:8px;margin-top:4px}dialog .hintd{font-size:13px;color
   <aside class="pane det" id="det" aria-label="Lead details"></aside>
 </main>
 <dialog id="dlg" aria-labelledby="dh"></dialog>
+<dialog id="td" aria-labelledby="tdh"></dialog>
 <script>
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const I={ar:'<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',call:'<svg viewBox="0 0 24 24"><path d="M6.5 3.5 9 4l1.500 4-2 1.700a12 12 0 0 0 5.800 5.800l1.700-2 4 1.500.5 2.500a2 2 0 0 1-2 2.500A16 16 0 0 1 4 5.500a2 2 0 0 1 2.500-2z"/></svg>',flag:'<svg viewBox="0 0 24 24"><path d="M5 21V4h13l-3 4 3 4H5"/></svg>',pen:'<svg viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/></svg>',lock:'<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',t1:'<svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>',t2:'<svg viewBox="0 0 24 24"><path d="m2 13 4 4L16 7M11 16l1 1L22 7"/></svg>',on:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>',off:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/></svg>',back:'<svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',user:'<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>'};
 const ME='You',TEAM=['Asha','Kabir','Meera','Dr. Rao'],ST={New:'b',Interested:'g','Follow up':'y',RNR:'y',Booked:'g','Not interested':'r'};
-const TPL=[['Ask for a good time','Hello {n}, thank you for your interest. When is a good time for our counsellor to call you?'],['Appointment reminder','Hello {n}, this is a reminder of your consultation tomorrow. Reply YES to confirm.'],['We tried to call','Hello {n}, we tried to call you today. Reply here and we will call you back.']];
 const H=36e5,now=Date.now(),ago=h=>now-h*H;
 const form=(n,c,k)=>({d:'in',x:'Hello! I filled in your form and would like to know more.',f:{Name:n,City:c,Concern:k}});
 let id=0;const C=[
@@ -219,9 +235,10 @@ function drawList(){
  const u=C.reduce((a,c)=>a+c.u,0);document.title=(u?`(${u}) `:'')+'CRM Chats demo'}
 function bubble(m,i){const nw=m.nw?' new':'';delete m.nw;
  if(m.d==='call')return `<div class="ev${nw}" id="m${i}">${I.call}${E(m.x)}, ${hm(m.t)}</div>`;
+ if(m.d==='ev')return `<div class="ev${nw}" id="m${i}">${I.flag}${E(m.x)}, ${hm(m.t)}</div>`;
  if(m.d==='note')return `<div class="m nt${nw}" id="m${i}"><div class="bub"><div class="hd">${I.lock}<span>Private note by ${E(m.by)}</span><time>${hm(m.t)}</time></div>${men(m.x)}</div></div>`;
  const f=m.f?`<dl>${Object.entries(m.f).map(([a,b])=>`<dt>${a}</dt><dd>${E(b)}</dd>`).join('')}</dl>`:'';
- return `<div class="m ${m.d}${nw}" id="m${i}"><div class="bub">${E(m.x)}${f}</div><div class="meta">${hm(m.t)}${m.d==='out'?`<span class="${m.r?'read':''}" title="${m.r?'Read':'Sent'}">${m.r?I.t2:I.t1}</span>`:''}</div></div>`}
+ return `<div class="m ${m.d}${nw}" id="m${i}"><div class="bub">${m.tp?wBody(m.tp):E(m.x)}${f}</div>${m.tp?wBtns(m.tp,i):''}<div class="meta">${m.tp?m.tp.cat+' template, ':''}${hm(m.t)}${m.d==='out'?`<span class="${m.r?'read':''}" title="${m.r?'Read':'Sent'}">${m.r?I.t2:I.t1}</span>`:''}</div></div>`}
 function drawChat(){const c=C[cur];
  $('ch').innerHTML=`<button class="btn ico back" id="back" aria-label="Back to chats">${I.back}</button><span class="av">${ini(c.n)}</span><div class="who"><h2>${E(c.n)}</h2><div class="sub"><span>+91 ${c.p}</span>${tag(c.s)}</div></div><button class="btn main" id="hc" aria-label="Call ${E(c.n)}">${I.call}<span class="lbl">Call</span></button><button class="btn ico info" id="info" aria-label="Lead details">${I.user}</button>`;
  let d='';$('msgs').innerHTML=c.m.map((m,i)=>{const x=day(m.t),h=x!==d?`<div class="day">${x}</div>`:'';d=x;return h+bubble(m,i)}).join('')+(c.ty?`<div class="typing">${E(c.n.split(' ')[0])} is typing…</div>`:'');
@@ -234,7 +251,7 @@ function callBox(c){const L=[...c.calls].sort((a,b)=>b.t-a.t),ok=L.filter(k=>k.o
  return `<div class="mx">${m.map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join('')}</div><div class="cl">${L.map(k=>{const D=[['Result',k.res],['Type',k.dir],['Called by',k.dir==='Incoming'?c.n+', taken by '+k.by:k.by],['Number','+91 '+c.p],['Started',wh(k)],['Rang for',k.ring+' sec'],['Talk time',k.ok?mmss(k.s):'Not answered'],['Ended',hm(k.t+(k.ring+k.s)*1e3)],['Discussed',k.x||'Nothing written'],['Next step',k.nx||'Not set'],['Recording',k.ok?'Not in this demo':'None, call not answered']];
  return `<details data-t="${k.t}"><summary><span class="${k.ok?'yes':'no'}">${I.call}</span><span>${k.dir} call, ${k.ok?mmss(k.s):'not answered'}<small>${E(k.by)}, ${wh(k)}</small></span><span class="ar">${I.ar}</span></summary><dl>${D.map(([a,b])=>`<dt>${a}</dt><dd>${E(b)}</dd>`).join('')}</dl></details>`}).join('')}</div>`}
 function activity(c){return [...c.rem.map(r=>({i:I.pen,x:'Remark: '+r.x,by:r.by,t:r.t})),...c.calls.map(k=>({i:I.call,x:k.ok?'Call answered, '+mmss(k.s):'Call not answered',by:k.by,t:k.t})),...(c.st||[]).map(k=>({i:I.flag,x:'Status changed to '+k.x,by:ME,t:k.t})),{i:I.user,x:'Lead came from '+c.src,by:'System',t:c.m[0].t}].sort((a,b)=>b.t-a.t)}
-function drawDet(){const c=C[cur],N=c.m.map((m,i)=>[m,i]).filter(([m])=>m.d==='note').reverse(),R=[...c.rem].sort((a,b)=>b.t-a.t)[0],D=[['Phone','+91 '+c.p],['Email',c.em],['Age, gender',c.ag],['City',c.city],['Concern',c.k],['Came from',c.src],['Owner',c.o],['Branch',c.br],['Doctor',c.dr],["Doctor's verdict",c.vd],['Objection',c.ob],['Budget',c.bg],['Next follow-up',c.fu],['Appointment',c.ap]],sc=$('det').firstChild?.scrollTop||0,same=drawDet.c===cur,op=[...$('det').querySelectorAll('details[open]')].map(d=>d.dataset.t);drawDet.c=cur;
+function drawDet(){const c=C[cur],N=c.m.map((m,i)=>[m,i]).filter(([m])=>m.d==='note').reverse(),R=[...c.rem].sort((a,b)=>b.t-a.t)[0],D=[['Phone','+91 '+c.p],['Email',c.em],['Age, gender',c.ag],['City',c.city],['Concern',c.k],['Came from',c.src],['Owner',c.o],['Branch',c.br],['Doctor',c.dr],["Doctor's verdict",c.vd],['Objection',c.ob],['Budget',c.bg],['Next follow-up',c.fu],['Appointment',c.ap],['Offers',c.stop?'Stopped by customer':'Allowed']],sc=$('det').firstChild?.scrollTop||0,same=drawDet.c===cur,op=[...$('det').querySelectorAll('details[open]')].map(d=>d.dataset.t);drawDet.c=cur;
  $('det').innerHTML=`<div class="dt"><section><h3>${E(c.n)}<button class="btn ico close" id="cd" aria-label="Close details">${I.x}</button></h3><div class="acts"><button class="btn main" id="dc">${I.call}Call</button><button class="btn" id="ar">${I.pen}Add remark</button></div></section>
  <section><h3>Last remark</h3>${R?`<div class="rem">${E(R.x)}<small>${E(R.by)}, ${day(R.t)} ${hm(R.t)}</small></div>`:'<p>No remark yet. Add one after you talk to the customer.</p>'}</section>
  <section><h3>CX metrics</h3><div class="mx">${metrics(c).map(([a,b,k])=>`<div class="${k||''}"><span>${a}</span><b>${b}</b></div>`).join('')}</div></section>
@@ -256,8 +273,8 @@ const REP=['Okay, thank you.','Yes, please call me in the evening.','Can you sen
 function incoming(c,x){const seen=c.id===cur&&!document.hidden&&(innerWidth>760||$('app').classList.contains('open'));c.ty=0;if(!seen)c.u++;add(c,{d:'in',x});if(c.id===cur)drawKeep();ping('in');if(!seen)toast(c,x)}
 function drawKeep(){const v=$('ta').value,f=document.activeElement===$('ta');draft[cur+mode]=v;drawComp();if(f)$('ta').focus()}
 let tt;function toast(c,x){document.querySelector('.toast')?.remove();const b=document.createElement('button');b.className='toast';b.innerHTML=`<b>${E(c.n)}</b><span>${E(x)}</span>`;b.onclick=()=>{b.remove();pick(c.id)};document.body.append(b);clearTimeout(tt);tt=setTimeout(()=>b.remove(),5000)}
-function sendMsg(x){const c=C[cur],m={d:'out',x};add(c,m);ping('out');
- setTimeout(()=>{m.r=1;c.ty=1;if(c.id===cur)drawChat()},1100);setTimeout(()=>incoming(c,REP[ri++%REP.length]),3200)}
+function sendMsg(x,tp,t){const c=C[cur],m={d:'out',x,tp},qr=tp?.b.find(b=>b[0]==='q');add(c,m);ping('out');
+ setTimeout(()=>{m.r=1;if(t){t.rd++;saveT()}c.ty=1;if(c.id===cur)drawChat()},1100);setTimeout(()=>incoming(c,qr?qr[1]:REP[ri++%REP.length]),3200)}
 function submit(){const x=$('ta').value.trim();if(!x)return;draft[cur+mode]='';$('ta').value='';grow();$('pop').hidden=true;if(mode==='note'){add(C[cur],{d:'note',x,by:ME});ping('note')}else sendMsg(x);$('ta').focus()}
 $('box').onsubmit=e=>{e.preventDefault();submit()};
 $('ta').oninput=()=>{draft[cur+mode]=$('ta').value;grow();const a=mode==='note'&&$('ta').value.slice(0,$('ta').selectionStart).match(/@([\w. ]*)$/),L=a?TEAM.filter(t=>t.toLowerCase().startsWith(a[1].toLowerCase())):[];if(mode==='note'){$('pop').hidden=!L.length;$('pop').innerHTML=L.map((t,i)=>`<button type="button" class="${i?'':'on'}" data-at="${t}">${t}</button>`).join('');return}const q=$('ta').value.slice(0,$('ta').selectionStart).match(SL);q?canned(q[1]):$('pop').hidden=true};
@@ -286,9 +303,7 @@ function startCall(c){if(live)return;$('app').classList.remove('showdet');const 
  b.querySelector('.end').onclick=()=>{clearInterval(r);clearTimeout(k);clearInterval(live.i);b.remove();const {ok,s,t}=live,ring=live.ring||Math.max(1,Math.round((Date.now()-t)/1e3));live=null;const log={ok,s,by:ME,t,ring,dir:'Outgoing',res:ok?'Answered':'No answer',x:'',nx:''};c.calls.push(log);c.m.push({d:'call',x:ok?'You called, '+mmss(s):'You called, no answer',t:Date.now(),nw:1});redraw(c);
   ask('Call ended',`<p class="hintd">${ok?'You talked for '+mmss(s)+'.':'The customer did not answer.'} Write a remark so your team knows.</p><label>Result<select name="res">${(ok?['Interested','Asked for details','Visit booked','Call back later','Not interested']:['No answer','Busy','Switched off','Wrong number']).map(o=>`<option>${o}</option>`).join('')}</select></label><label>Remark<textarea name="x" required maxlength="500" data-f></textarea></label><label>Next follow-up<input name="fu" type="datetime-local"></label>`,f=>{if(!f.x.trim())return false;log.res=f.res;log.x=f.x.trim();c.rem.push({x:log.x,by:ME,t:Date.now()});if(f.fu){const d=new Date(f.fu);c.fu=d.toLocaleDateString('en-IN',{day:'numeric',month:'short'})+', '+hm(d);log.nx='Follow up on '+c.fu}redraw(c)})}}
 function at(t){const a=$('ta'),p=a.selectionStart,h=a.value.slice(0,p).replace(/@[\w. ]*$/,'@'+t+' ');a.value=h+a.value.slice(p);draft[cur+mode]=a.value;$('pop').hidden=true;a.focus();a.setSelectionRange(h.length,h.length);grow()}
-function tpls(){if(!$('pop').hidden&&$('pop').dataset.k==='tpl'){$('pop').hidden=true;return}const n=C[cur].n==='Unknown number'?'there':C[cur].n.split(' ')[0];$('pop').innerHTML=TPL.map(([a,b],i)=>`<button type="button" data-tp="${i}"><b>${a}</b><small>${E(b.replace('{n}',n))}</small></button>`).join('');$('pop').dataset.k='tpl';$('pop').hidden=false}
-$('tpl').onclick=$('tpl2').onclick=tpls;
-$('pop').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ed)editCan(b.dataset.ed);else if(b.dataset.at||b.dataset.cr)choose(b);else{$('pop').hidden=true;sendMsg(b.querySelector('small').textContent)}};
+$('pop').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ed)editCan(b.dataset.ed);else if(b.dataset.at||b.dataset.cr)choose(b)};
 $('t-m').onclick=()=>setMode('msg');$('t-n').onclick=()=>setMode('note');
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){flt=b.dataset.f;drawList()}};$('q').oninput=$('sort').onchange=drawList;
 $('list').onclick=e=>{const b=e.target.closest('.chat');if(b)pick(+b.dataset.id)};
@@ -299,6 +314,77 @@ $('test').onclick=()=>{const L=C.filter(c=>c.id!==cur&&c.n!=='Unknown number');i
 function drawSnd(){$('snd').innerHTML=(snd?I.on:I.off)+`<span class="lbl">Sound ${snd?'on':'off'}</span>`;$('snd').setAttribute('aria-pressed',snd);$('snd').setAttribute('aria-label','Sound '+(snd?'on':'off'))}
 $('snd').onclick=()=>{snd=!snd;try{localStorage.setItem('demo-sound',snd?'on':'off')}catch(e){}drawSnd();ping('in')};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('app').classList.remove('showdet')});
+/* WhatsApp templates: approval is pretend, nothing goes to Meta */
+const T0=[
+ {n:'appointment_reminder',cat:'Utility',l:'English',h:'Appointment reminder',x:'Hello {{1}}, this is a reminder of your visit on *{{2}}*. Please reply if you want to change the time.',f:'',v:[['name','Rohan'],['appt','Friday, 11:30 am']],b:[['q','Confirm'],['q','Change time']],st:'Approved',sent:42,rd:37},
+ {n:'missed_call_followup',cat:'Utility',l:'English',h:'',x:'Hello {{1}}, we tried to call you today about your enquiry. When is a good time to call you again?',f:'',v:[['name','Rohan']],b:[['q','Call me now'],['q','Call in the evening']],st:'Approved',sent:58,rd:44},
+ {n:'visit_booked',cat:'Utility',l:'Hindi',h:'',x:'नमस्ते {{1}}, आपकी विज़िट {{2}} के लिए बुक हो गई है। समय बदलना हो तो हमें यहीं लिखें।',f:'',v:[['name','Rohan'],['appt','Friday, 11:30 am']],b:[],st:'Approved',sent:19,rd:17},
+ {n:'free_consultation_week',cat:'Marketing',l:'English',h:'Free consultation week',x:'Hello {{1}}, this week your first consultation for {{2}} is free. Would you like us to book a time for you?',f:'Tap Stop offers if you do not want these messages',v:[['name','Rohan'],['concern','Hair transplant']],b:[['q','Book my visit'],['q','Stop offers']],st:'Approved',sent:120,rd:81},
+ {n:'emi_offer',cat:'Marketing',l:'English',h:'Easy monthly payments',x:'Hello {{1}}, you can now pay for your treatment in easy monthly parts. Shall we share the plan with you?',f:'',v:[['name','Rohan']],b:[['q','Share the plan'],['u','Visit website','https://example.com'],['q','Stop offers']],st:'Approved',sent:64,rd:40},
+ {n:'sure_result_offer',cat:'Marketing',l:'English',h:'',x:'Hello {{1}}, get 100% guaranteed hair growth. Book your visit today.',f:'',v:[['name','Rohan']],b:[],st:'Rejected',why:'It promises a medical result. Remove the promise and submit again.',sent:0,rd:0}];
+const SRC={name:['Customer name',c=>first(c)],appt:['Appointment',c=>c.ap],fu:['Next follow-up',c=>c.fu],doc:['Doctor',c=>c.dr],concern:['Concern',c=>c.k],city:['City',c=>c.city],own:['Typed when sending',()=>'']};
+const val=(k,c)=>{const v=SRC[k][1](c);return /^(not |none)/i.test(v)?'':v};
+let T=T0.map(t=>({...t}));try{const v=JSON.parse(localStorage.getItem('demo-tpl'));if(Array.isArray(v)&&v.every(t=>t.n&&t.x&&Array.isArray(t.v)&&Array.isArray(t.b)))T=v}catch(e){}
+const saveT=()=>{try{localStorage.setItem('demo-tpl',JSON.stringify(T))}catch(e){}};
+const TS={Approved:'g','In review':'y',Rejected:'r'},PROMO=/\b(offers?|discount|sale|free|deal|cashback|coupon|limited time|hurry)\b|%\s*off/i;
+const put=(x,v)=>x.replace(/\{\{(\d+)\}\}/g,(a,n)=>v[n-1]||a),vars=x=>[...x.matchAll(/\{\{(\d+)\}\}/g)].map(m=>+m[1]);
+const wa=x=>E(x).replace(/\*([^*\n]+)\*/g,'<b>$1</b>'),plain=x=>x.replace(/\*([^*\n]+)\*/g,'$1');
+const wBody=t=>(t.h?`<span class="wh">${E(t.h)}</span>`:'')+wa(t.x)+(t.f?`<span class="wf">${E(t.f)}</span>`:'');
+const wBtns=(t,i)=>t.b.length?`<div class="wb">${t.b.map(b=>b[0]==='q'&&i!==undefined?`<button data-qr="${i}" title="Click to act as the customer">${E(b[1])}</button>`:`<span>${E(b[1])}</span>`).join('')}</div>`:'';
+const catTag=k=>`<span class="tag t-${k==='Utility'?'b':'n'}">${k}</span>`;
+let V={};
+function say(h,x,fn){document.querySelector('.toast')?.remove();const b=document.createElement('button');b.className='toast';b.innerHTML=`<b>${E(h)}</b><span style="white-space:normal">${E(x)}</span>`;b.onclick=()=>{b.remove();fn?.()};($('td').open?$('td'):document.body).append(b);clearTimeout(tt);tt=setTimeout(()=>b.remove(),7000)}
+function tpls(send){$('pop').hidden=true;V={send,cat:'All'};tList();if(!$('td').open)$('td').showModal()}
+function shell(h,body,foot,back){$('td').innerHTML=`<div class="th">${back?`<button class="btn ico" id="tk" aria-label="Back to templates">${I.back}</button>`:''}<h2 id="tdh">${E(h)}</h2><button class="btn ico" id="tx" aria-label="Close">${I.x}</button></div><div class="tb">${body}</div>${foot?`<div class="tf">${foot}</div>`:''}`;$('tx').onclick=()=>$('td').close();if(back)$('tk').onclick=tList}
+function tList(){V.v='list';const c=C[cur],B=V.send?T.filter(t=>t.st==='Approved'):T,L=B.filter(t=>V.cat==='All'||t.cat===V.cat);
+ shell(V.send?'Send a template to '+c.n:'WhatsApp templates',`<p class="tn">${V.send?'Only approved templates can be sent.':'Meta must approve a template before you can send it. In this demo the approval is pretend and takes 6 seconds.'}</p>${V.send&&c.stop?'<div class="warn">This customer stopped offers, so Marketing templates cannot be sent. Utility templates still work.</div>':''}<div class="chips" role="group" aria-label="Category">${['All','Utility','Marketing'].map(k=>`<button data-tc="${k}" aria-pressed="${k===V.cat}">${k} ${k==='All'?B.length:B.filter(t=>t.cat===k).length}</button>`).join('')}</div>
+ ${L.length?`<div class="tl2">${L.map(t=>`<button class="ti" data-ti="${T.indexOf(t)}" ${V.send&&c.stop&&t.cat==='Marketing'?'disabled style="opacity:.5;cursor:default"':''}><span><b>${E(t.n)}</b><p>${E(plain(V.send?put(t.x,t.v.map(v=>val(v[0],c))):t.x))}</p>${t.why?`<small class="${t.st==='Rejected'?'why':''}">${E(t.why)}</small>`:''}<small>${E(t.l)}${V.send?'':`, sent ${t.sent}, read ${t.rd}`}</small></span><span class="tg">${catTag(t.cat)}${V.send?'':`<span class="tag t-${TS[t.st]}">${t.st}</span>`}</span></button>`).join('')}</div>`:'<p class="empty">No templates here yet.</p>'}`,V.send?'':'<span class="grow"></span><button class="btn main" id="tnew">Create template</button>');
+ if($('tnew'))$('tnew').onclick=()=>tEdit(-1);
+ $('td').querySelector('.chips').onclick=e=>{const b=e.target.closest('button');if(b){V.cat=b.dataset.tc;tList()}};
+ $('td').querySelectorAll('[data-ti]').forEach(b=>b.onclick=()=>V.send?tSend(+b.dataset.ti):tEdit(+b.dataset.ti))}
+function tSend(i){V.v='send';const t=T[i],c=C[cur],vals=t.v.map(v=>val(v[0],c));
+ shell(t.n,`<form class="te" id="tform"><div>${t.cat==='Marketing'?'<div class="warn">Marketing message. Send it only to customers who agreed to get offers.</div>':''}${t.v.length?t.v.map((v,k)=>`<label>${E(SRC[v[0]][0]==='Typed when sending'?'Value '+(k+1):SRC[v[0]][0])}<input data-v="${k}" required maxlength="200" value="${E(vals[k])}" placeholder="Example: ${E(v[1])}"></label>`).join(''):'<p class="tn">This template has nothing to fill in.</p>'}<p class="hintd">The other words cannot be changed, because Meta approved them exactly like this.</p></div><div class="pv"><h3>What ${E(first(c)==='there'?'the customer':first(c))} will see</h3><div class="ph" id="tp"></div></div></form>`,`${catTag(t.cat)}<span class="grow"></span><button class="btn main" form="tform">Send template</button>`,1);
+ const made=()=>({...t,x:put(t.x,vals)}),dr=()=>$('tp').innerHTML=`<div class="wt">${wBody(made())}</div>${wBtns(t)}`;dr();
+ $('tform').oninput=e=>{vals[e.target.dataset.v]=e.target.value;e.target.setCustomValidity('');dr()};
+ $('tform').onsubmit=e=>{e.preventDefault();const bad=vals.findIndex(v=>!v.trim());if(bad>=0){const f=$('tform').querySelector(`[data-v="${bad}"]`);f.setCustomValidity('Please fill this');f.reportValidity();return}
+  const m=made();$('td').close();mode='msg';t.sent++;saveT();sendMsg(plain(m.x),{n:t.n,cat:t.cat,h:t.h,x:m.x,f:t.f,b:t.b},t);drawComp()}}
+function tEdit(i){V.v='edit';const nw=i<0,t=nw?{n:'',cat:'Utility',l:'English',h:'',x:'',f:'',v:[],b:[],st:''}:T[i],wait=t.st==='In review',lock=t.st==='Approved';let vs=t.v.map(v=>[...v]);
+ const opt=(o,s)=>o.map(([k,l])=>`<option value="${k}" ${k===s?'selected':''}>${l}</option>`).join('');
+ shell(nw?'Create template':t.n,`<form class="te" id="tform" novalidate><div>${wait?'<div class="warn">Waiting for approval. You can edit it after the answer comes.</div>':''}${t.why?`<div class="${t.st==='Rejected'?'err':'warn'}">${E(t.why)}</div>`:''}<div id="terr" role="alert"></div>
+ <fieldset ${wait?'disabled':''} style="margin:0"><fieldset><legend>Category</legend><div class="cats">${[['Utility','Updates the customer needs: visit reminder, booking, missed call.'],['Marketing','Offers, discounts, news, or asking them to come back.']].map(([k,d])=>`<label><input type="radio" name="cat" value="${k}" ${k===t.cat?'checked':''} ${lock?'disabled':''}>${k}<small>${d}</small></label>`).join('')}</div></fieldset>
+ <div id="tw"></div><div class="two"><label>Template name<input name="n" maxlength="60" value="${E(t.n)}" ${nw?'data-f':'disabled'} placeholder="visit_reminder"></label><label>Language<select name="l" ${nw?'':'disabled'}>${['English','Hindi','Punjabi','Gujarati','Marathi'].map(l=>`<option ${l===t.l?'selected':''}>${l}</option>`).join('')}</select></label></div>
+ <label>Title on top (optional)<input name="h" maxlength="60" value="${E(t.h)}"></label>
+ <label>Message<textarea name="x" maxlength="1024" style="height:120px">${E(t.x)}</textarea></label><p class="hintd"><button type="button" class="link" id="tv">Add customer detail</button> <span id="tcnt"></span></p>
+ <div id="tvs"></div><label>Small text at the bottom (optional)<input name="f" maxlength="60" value="${E(t.f)}"></label>
+ <fieldset><legend>Buttons (optional, up to 3)</legend>${[0,1,2].map(k=>{const b=t.b[k]||['',''];return `<div class="bt3"><select name="bt${k}" aria-label="Button ${k+1} type">${opt([['','No button'],['q','Quick reply'],['u','Open website'],['p','Call us']],b[0])}</select><input name="bx${k}" aria-label="Button ${k+1} text" maxlength="25" placeholder="Button text" value="${E(b[1])}"><input name="bv${k}" aria-label="Button ${k+1} link or number" placeholder="Link or number" value="${E(b[2]||'')}"></div>`}).join('')}</fieldset></fieldset></div><div class="pv"><h3>Preview</h3><div class="ph" id="tp"></div></div></form>`,
+ `${nw?'':'<button class="btn" id="tdel">Delete</button>'}<span class="grow"></span>${wait?'':`<button class="btn main" form="tform">${nw?'Submit for approval':'Submit again'}</button>`}`,1);
+ const F_=$('tform'),g=k=>F_.elements[k].value.trim();
+ const read=()=>({n:g('n'),cat:F_.elements.cat.value,l:g('l'),h:g('h'),x:g('x'),f:g('f'),v:vs,b:[0,1,2].filter(k=>g('bt'+k)).map(k=>g('bt'+k)==='q'?['q',g('bx'+k)]:[g('bt'+k),g('bx'+k),g('bv'+k)])});
+ const rows=()=>{const n=Math.min(20,Math.max(0,...vars(F_.elements.x.value)));if($('tvs').children.length===n&&vs.length>=n)return;while(vs.length<n)vs.push([vs.length?'own':'name',vs.length?'':'Rohan']);
+  $('tvs').innerHTML=vs.slice(0,n).map((v,k)=>`<div class="two"><label>{{${k+1}}} is<select data-s="${k}">${opt(Object.entries(SRC).map(([a,b])=>[a,b[0]]),v[0])}</select></label><label>Example for Meta<input data-e="${k}" maxlength="100" value="${E(v[1])}"></label></div>`).join('')};
+ const dr=()=>{rows();const d=read();$('tcnt').textContent=F_.elements.x.value.length+' of 1024 letters';$('tp').innerHTML=d.x||d.h?`<div class="wt">${wBody({...d,x:put(d.x,vs.map(v=>v[1]))})}</div>${wBtns(d)}`:'<p class="tn">Write a message to see it here.</p>';
+  $('tw').innerHTML=d.cat==='Utility'&&PROMO.test(d.h+' '+d.x+' '+d.f)?'<div class="warn">This reads like an offer. Meta may change it to Marketing.</div>':'';[0,1,2].forEach(k=>{const y=g('bt'+k);F_.elements['bx'+k].hidden=!y;F_.elements['bv'+k].hidden=!y||y==='q';F_.elements['bv'+k].placeholder=y==='p'?'+91 98XXX XXXXX':'https://example.com'})};dr();
+ F_.oninput=e=>{const s=e.target.dataset;if(s.s)vs[s.s][0]=e.target.value;if(s.e)vs[s.e][1]=e.target.value;dr()};
+ $('tv').onclick=()=>{const a=F_.elements.x,k=Math.max(0,...vars(a.value))+1;a.setRangeText(`{{${k}}}`,a.selectionStart,a.selectionEnd,'end');a.focus();dr()};
+ if($('tdel'))$('tdel').onclick=e=>{if(e.target.dataset.y){T=T.filter(o=>o!==t);saveT();tList()}else{e.target.dataset.y=1;e.target.textContent='Press again to delete'}};
+ F_.onsubmit=e=>{e.preventDefault();const d=read(),u=vars(d.x),mx=Math.max(0,...u),er=[];d.v=vs.slice(0,mx).map(v=>[v[0],v[1].trim()]);
+  if(!/^[a-z0-9_]+$/.test(d.n))er.push('Name: use only small letters, numbers and _ (no spaces).');else if(T.some(o=>o!==t&&o.n===d.n&&o.l===d.l))er.push('This name is already used in '+d.l+'.');
+  if(!d.x)er.push('Write the message.');if(/^\{\{\d+\}\}|\{\{\d+\}\}$/.test(d.x))er.push('The message cannot start or end with a customer detail. Add some words around it.');if(/\}\}\s*\{\{/.test(d.x))er.push('Put words between two customer details.');
+  if(/\{\{|\}\}/.test(d.h+d.f)||/\{\{|\}\}/.test(d.x.replace(/\{\{\d+\}\}/g,'')))er.push('Customer details must look like {{1}} and can be used only in the message.');
+  for(let k=1;k<=Math.min(mx,20);k++)if(!u.includes(k)){er.push(`{{${k}}} is missing. Number them 1, 2, 3 in order.`);break}if(u.includes(0)||mx>20)er.push('Number the customer details from 1 to 20.');if(d.v.some(v=>!v[1]))er.push('Give an example for each customer detail.');
+  if(d.b.some(b=>!b[1]))er.push('Write the text for each button.');if(d.b.some(b=>b[0]==='u'&&!/^https?:\/\/\S+\.\S+$/.test(b[2])))er.push('A website button needs a full link starting with https://');if(d.b.some(b=>b[0]==='p'&&!/^\+?[\dXx ]{8,16}$/.test(b[2])))er.push('A call button needs a phone number.');
+  if(er.length){$('terr').innerHTML=`<div class="err">${er.map(E).join('<br>')}</div>`;$('terr').scrollIntoView({block:'nearest'});return}
+  const o={sent:0,rd:0,...t,...d,st:'In review',why:'',due:Date.now()+6000};if(nw)T=[o,...T];else T=T.map(z=>z===t?o:z);saveT();review(o);V.cat='All';tList()}
+ ;F_.querySelector('[data-f]')?.focus()}
+function review(t){setTimeout(()=>{if(!T.includes(t))return;const all=t.h+' '+t.x+' '+t.f;delete t.due;
+ if(/guarantee|100\s*%|\bcures?\b|permanent result/i.test(all)){t.st='Rejected';t.why='It promises a medical result. Remove the promise and submit again.'}
+ else if(/bit\.ly|tinyurl|wa\.me/i.test(all+JSON.stringify(t.b))){t.st='Rejected';t.why='It uses a short link. Use the full website link and submit again.'}
+ else{t.st='Approved';if(t.cat==='Utility'&&PROMO.test(all)){t.cat='Marketing';t.why='Changed from Utility to Marketing, because it reads like an offer.'}}
+ saveT();if($('td').open&&V.v==='list')tList();ping('note');say(t.st==='Approved'?'Template approved':'Template rejected',t.n+(t.why?': '+t.why:' is ready to send.'),()=>{if(!$('td').open)tpls(false)})},Math.max(0,(t.due||0)-Date.now()))}
+function tapped(c,x){incoming(c,x);if(/^stop\b/i.test(x)&&!c.stop){c.stop=1;c.m.push({d:'ev',x:'Customer stopped offers',t:Date.now()});redraw(c)}}
+T.filter(t=>t.st==='In review').forEach(review);
+$('tpl').onclick=$('tpl2').onclick=()=>tpls(true);$('tm').onclick=()=>tpls(false);
+$('msgs').onclick=e=>{const b=e.target.closest('[data-qr]');if(b)tapped(C[cur],b.textContent)};
 drawSnd();all();setInterval(()=>{if(!document.activeElement?.closest('#det'))drawDet()},3e4);
 </script>
 </body>
